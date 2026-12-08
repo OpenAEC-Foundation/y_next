@@ -9,6 +9,7 @@
       "notices": [
         "LICENSE",
         "Y-NEXT-PACKAGING-NOTICE.txt",
+        "Y-NEXT-PACKAGING-NOTICE.txt",
         "fonts/OFL.txt"
       ],
       "sourceArchive": "source/cad-source-20261013.zip",
@@ -21,6 +22,7 @@
       ],
       "notices": [
         "Y-NEXT-PACKAGING-NOTICE.txt",
+        "Y-NEXT-PACKAGING-NOTICE.txt",
         "notices/LICENSE",
         "notices/LICENSE.GPL",
         "notices/node_modules/@fontsource/inter/LICENSE",
@@ -31,11 +33,7 @@
         "notices/src/services/pdf/vendor/HarfBuzz-LICENSE.txt"
       ],
       "sourceArchive": "source/planner-source-1f127177-complete.zip",
-      "localizedDocRewrites": [
-        "docs/nb/gids-goed-plannen.md",
-        "docs/nb/uitleg-kritiek-pad.md",
-        "docs/nb/uitleg-nivelleren.md"
-      ]
+      "localizedDocRewrites": []
     }
   }
 }
